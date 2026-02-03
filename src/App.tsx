@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, Navigate, Outlet, Route, Routes, useLocation, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import logo from './assets/Harmiana_logo.png';
+import logo from './assets/Kraxus_logo.png';
 import crystalGrid1 from './assets/crystal-grid-1.png';
 import crystalGrid2 from './assets/crystal-grid-2.png';
 
@@ -68,8 +68,8 @@ function LangLayout() {
       <header className="px-6 py-5 border-b border-navy-800/60">
         <div className="max-w-5xl mx-auto flex items-center justify-between">
           <Link to={`/${lang}`} className="flex items-center gap-3 group">
-            <img src={logo} alt="Harmiana logo" className="h-10 w-10 rounded-full" />
-            <span className="font-display text-xl font-semibold tracking-tight text-white">Harmiana</span>
+            <img src={logo} alt="Kraxus logo" className="h-10 w-10 rounded-full" />
+            <span className="font-display text-xl font-semibold tracking-tight text-white">Kraxus</span>
           </Link>
           <div className="flex items-center gap-6">
             <nav className="hidden sm:flex items-center gap-5 text-sm text-slate-400">
@@ -133,7 +133,7 @@ function LangLayout() {
           <div className="space-y-3">
             <div className="flex items-center gap-3">
               <img src={logo} alt="" className="h-8 w-8 rounded-full" />
-              <span className="font-display font-semibold text-white">Harmiana</span>
+              <span className="font-display font-semibold text-white">Kraxus</span>
             </div>
             <p className="text-sm text-slate-500 max-w-xs">{t('footer.tagline')}</p>
             <p className="text-xs text-slate-600">{t('footer.copy')}</p>

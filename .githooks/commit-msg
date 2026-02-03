@@ -1,0 +1,5 @@
+#!/bin/sh
+# Strip Co-Authored-By lines to prevent Claude from appearing as a GitHub contributor
+sed -i '' '/^Co-Authored-By:/d' "$1"
+# Remove trailing blank lines left behind
+sed -i '' -e :a -e '/^\n*$/{$d;N;ba' -e '}' "$1"
